@@ -1,0 +1,188 @@
+{
+  "name": "topview",
+  "grid_cm": 0.5,
+  "output_dir": "out/topview",
+  "flow": {
+    "throat_speed_mps": 0.8,
+    "reynolds": 200,
+    "u_lattice": 0.08,
+    "warmup_steps": 12000,
+    "average_steps": 4000
+  },
+  "cases": [
+    {
+      "name": "T1_along_row",
+      "override": {
+        "cabinet": {
+          "width": 70,
+          "height": 40,
+          "wall": 1.0
+        },
+        "inlet": {
+          "y_bottom": 17,
+          "y_top": 23,
+          "duct_length": 10,
+          "shape": "straight"
+        },
+        "outlet": {
+          "y_bottom": 17,
+          "y_top": 23,
+          "duct_length": 6
+        },
+        "clothes": {
+          "x": [
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "top": 32,
+          "length": 24,
+          "thickness": 1.0,
+          "strip": 1.5
+        }
+      }
+    },
+    {
+      "name": "T2_cross_open",
+      "override": {
+        "cabinet": {
+          "width": 40,
+          "height": 70,
+          "wall": 1.0
+        },
+        "inlet": {
+          "y_bottom": 32,
+          "y_top": 38,
+          "duct_length": 10,
+          "shape": "straight"
+        },
+        "outlet": {
+          "y_bottom": 32,
+          "y_top": 38,
+          "duct_length": 6
+        },
+        "clothes": {
+          "orientation": "horizontal",
+          "y": [
+            15,
+            25,
+            35,
+            45,
+            55
+          ],
+          "x0": 8,
+          "x1": 32,
+          "thickness": 1.0,
+          "strip": 1.5
+        }
+      }
+    },
+    {
+      "name": "T3_cross_plenum",
+      "override": {
+        "cabinet": {
+          "width": 56,
+          "height": 70,
+          "wall": 1.0
+        },
+        "inlet": {
+          "y_bottom": 32,
+          "y_top": 38,
+          "duct_length": 10,
+          "shape": "straight"
+        },
+        "outlet": {
+          "y_bottom": 32,
+          "y_top": 38,
+          "duct_length": 6
+        },
+        "clothes": {
+          "orientation": "horizontal",
+          "y": [
+            15,
+            25,
+            35,
+            45,
+            55
+          ],
+          "x0": 16,
+          "x1": 40,
+          "thickness": 1.0,
+          "strip": 1.5
+        },
+        "obstacles": [
+          {
+            "type": "perforated",
+            "axis": "y",
+            "x": 8,
+            "y0": 0,
+            "y1": 70,
+            "thickness": 0.6,
+            "holes": [
+              [
+                9.5,
+                10.5
+              ],
+              [
+                19.5,
+                20.5
+              ],
+              [
+                29.5,
+                30.5
+              ],
+              [
+                39.5,
+                40.5
+              ],
+              [
+                49.5,
+                50.5
+              ],
+              [
+                59.5,
+                60.5
+              ]
+            ]
+          },
+          {
+            "type": "perforated",
+            "axis": "y",
+            "x": 48,
+            "y0": 0,
+            "y1": 70,
+            "thickness": 0.6,
+            "holes": [
+              [
+                9.5,
+                10.5
+              ],
+              [
+                19.5,
+                20.5
+              ],
+              [
+                29.5,
+                30.5
+              ],
+              [
+                39.5,
+                40.5
+              ],
+              [
+                49.5,
+                50.5
+              ],
+              [
+                59.5,
+                60.5
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
